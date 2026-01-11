@@ -1,0 +1,33 @@
+{
+  "name": "shipany-template-two",
+  "description": "Full-stack SaaS starter with auth, payments (Stripe/Creem), admin dashboard, billing, and i18n.",
+  "version": "1.0.0",
+  "category": "saas",
+  "keywords": ["saas", "admin", "billing", "stripe", "creem", "auth", "i18n"],
+  "features": ["auth", "payments", "admin-dashboard", "billing", "rbac", "i18n", "settings"],
+  "tech_stack": {
+    "framework": "next.js",
+    "language": "typescript",
+    "styling": "tailwindcss"
+  },
+  "mcp_required": [],
+  "extensibility": "medium",
+  "template_model": {
+    "blocks": [],
+    "pages": {},
+    "themes": ["default"]
+  },
+  "block_catalog": [],
+  "files": {
+    "structure": "src/",
+    "editable": ["src/**", "public/**", "content/**"],
+    "readonly": [
+      "package.json",
+      "tsconfig.json",
+      "next.config.mjs",
+      "postcss.config.mjs",
+      "pnpm-lock.yaml"
+    ]
+  },
+  "apply_command": "cp -r . {target}"
+}

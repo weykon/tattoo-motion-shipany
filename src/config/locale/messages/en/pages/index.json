@@ -1,0 +1,203 @@
+{
+  "page": {
+    "show_sections": [
+      "hero",
+      "layers",
+      "motion",
+      "lab",
+      "gallery",
+      "cta"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "把纹身当成游戏皮肤来渲染",
+        "highlight_text": "多层贴图思维",
+        "description": "用分层贴图的经验写 prompt：皮肤、墨线、凹凸、油光、血管、金属墨、微伤痕。<br/>再加上 motion 镜头与节奏，直接出一段展示视频。",
+        "announcement": {
+          "badge": "NEW",
+          "title": "🎨 INKFORGE Motion Lab",
+          "url": "/lab"
+        },
+        "tip": "⚡ 用材质师的手法打磨每一个像素",
+        "buttons": [
+          {
+            "title": "进入工坊",
+            "icon": "Zap",
+            "url": "/lab",
+            "target": "_self",
+            "variant": "default"
+          },
+          {
+            "title": "了解原理",
+            "icon": "BookOpenText",
+            "url": "/#layers",
+            "target": "_self",
+            "variant": "outline"
+          }
+        ],
+        "show_avatars": false,
+        "show_award": false,
+        "image": {
+          "src": "/imgs/features/admin.png",
+          "alt": "hero",
+          "width": 1200,
+          "height": 800
+        },
+        "image_invert": {
+          "src": "/imgs/features/admin-dark.png",
+          "alt": "hero",
+          "width": 1200,
+          "height": 800
+        }
+      },
+      "layers": {
+        "block": "features-list",
+        "id": "layers",
+        "title": "多层渲染 Prompt 栈",
+        "label": "渲染架构",
+        "description": "像给游戏角色做材质一样写纹身：每一层都要有用途、有材质、有光。",
+        "items": [
+          {
+            "title": "Base / Diffuse",
+            "description": "表皮层基础色，包含毛孔、细汗、肤色变化",
+            "icon": "RiEyeFill",
+            "image": { "src": "/imgs/features/1.png", "alt": "base" }
+          },
+          {
+            "title": "Ink Mask",
+            "description": "纹身墨水沉积，边缘晕染，局部扩散",
+            "icon": "RiPenNibFill",
+            "image": { "src": "/imgs/features/2.png", "alt": "ink" }
+          },
+          {
+            "title": "Normal Relief",
+            "description": "皮肤凸起与凹陷，形成浅浮雕触感",
+            "icon": "RiMountainFill",
+            "image": { "src": "/imgs/features/3.png", "alt": "normal" }
+          },
+          {
+            "title": "Subsurface SSS",
+            "description": "皮肤下透出的血色与温度，弱光环境下的辉光",
+            "icon": "RiSparklingFill",
+            "image": { "src": "/imgs/features/4.png", "alt": "sss" }
+          },
+          {
+            "title": "Specular Oil",
+            "description": "油脂高光、护理油闪点、湿润质感",
+            "icon": "RiDropFill",
+            "image": { "src": "/imgs/features/5.png", "alt": "specular" }
+          },
+          {
+            "title": "Micro Detail",
+            "description": "细微伤痕、脱皮、针孔，增加真实感",
+            "icon": "RiScissorsCutFill",
+            "image": { "src": "/imgs/features/6.png", "alt": "micro" }
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "motion": {
+        "block": "features-step",
+        "id": "motion",
+        "title": "Motion 展示视频结构",
+        "label": "时间轴",
+        "description": "8-12 秒的电影感镜头语言，让纹身'活'起来",
+        "image": { "src": "/imgs/features/landing-page.png", "alt": "motion" },
+        "image_position": "right",
+        "text_align": "left",
+        "items": [
+          {
+            "title": "0-3s: Macro Glide",
+            "description": "镜头贴着纹身表面滑行，强调墨线与皮肤纹理",
+            "image": { "src": "/imgs/features/7.png", "alt": "glide" }
+          },
+          {
+            "title": "3-7s: Light Pulse",
+            "description": "柔光扫过，SSS 与高光逐步显现，纹身像会呼吸",
+            "image": { "src": "/imgs/features/8.png", "alt": "pulse" }
+          },
+          {
+            "title": "7-12s: Hero Reveal",
+            "description": "拉远镜头，看完整纹样构图，背景渐暗，收束光圈",
+            "image": { "src": "/imgs/features/1.png", "alt": "reveal" }
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "lab": {
+        "block": "features-accordion",
+        "id": "lab",
+        "title": "Prompt 工坊",
+        "label": "创作工具",
+        "description": "点选渲染层、镜头光线、图案主题，生成专属 prompt",
+        "items": [
+          {
+            "title": "渲染层",
+            "description": "皮肤毛孔、墨线扩散、微起伏、皮下透光、油光高光、金属墨、微伤痕",
+            "icon": "RiPaletteFill"
+          },
+          {
+            "title": "镜头光线",
+            "description": "85mm 微距、柔光边缘、体积雾、暖调电影、背光轮廓、窗光柔光",
+            "icon": "RiCameraLensFill"
+          },
+          {
+            "title": "图案主题",
+            "description": "黑色几何、新传统玫瑰、日式龙、写实肖像、生物机械、天体月相",
+            "icon": "RiBrush3Fill"
+          }
+        ]
+      },
+      "gallery": {
+        "id": "gallery",
+        "title": "作品 Gallery",
+        "label": "预设模板",
+        "description": "多层渲染的实操案例，附完整 prompt",
+        "items": [
+          {
+            "title": "Blackwork Snake & Skull",
+            "description": "写实风格 + SSS + 油光",
+            "icon": "RiSnakeFill"
+          },
+          {
+            "title": "Japanese Dragon Sleeve",
+            "description": "传统风格 + 微起伏",
+            "icon": "RiDragonFill"
+          },
+          {
+            "title": "Celestial Moon Phases",
+            "description": "几何风格 + 金属墨",
+            "icon": "RiMoonFill"
+          },
+          {
+            "title": "Classic Eagle",
+            "description": "写实 + 血管纹理",
+            "icon": "Ri EagleFill"
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "用材质师的心态打磨每一个纹身",
+        "description": "多层渲染 × Motion 提示词 = 会呼吸的作品",
+        "buttons": [
+          {
+            "title": "开始创作",
+            "icon": "Zap",
+            "url": "/lab",
+            "target": "_self"
+          },
+          {
+            "title": "查看 Gallery",
+            "icon": "Image",
+            "url": "/gallery",
+            "target": "_self",
+            "variant": "outline"
+          }
+        ],
+        "className": "bg-muted"
+      }
+    }
+  }
+}

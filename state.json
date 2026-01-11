@@ -1,0 +1,30 @@
+{
+  "phase": "iterate-check",
+  "project_path": "test/tattoo-motion-shipany",
+  "created_at": "2026-01-11T20:35:00Z",
+  "last_updated": "2026-01-11T21:15:00Z",
+  "current_skill": null,
+  "outputs": {
+    "trend2work": {
+      "status": "pending",
+      "files": ["project-brief.json", "keywords.json"],
+      "completed_at": null
+    },
+    "tech-dev": {
+      "status": "completed",
+      "files": [
+        ".env.local",
+        "src/config/locale/messages/en/pages/index.json",
+        "src/config/locale/messages/zh/pages/index.json",
+        "supabase schema: tattoo_motion"
+      ],
+      "completed_at": "2026-01-11T21:15:00Z"
+    },
+    "iterate-check": {
+      "status": "pending",
+      "last_check": null
+    }
+  },
+  "build_status": "success",
+  "note": "Docs route disabled for tattoo site. Fill .env.local with real credentials for production."
+}
